@@ -61,7 +61,7 @@ Further improvements may include notifications for human reviewers, audit tracki
 **Faith Chebet**
 
 Clinical Medicine and Surgery Graduate | Healthcare Technology | Health Informatics | AI Automation
-
 ## Workflow Screenshot
 
-![FaithCare Make.com Automation Workflow](Screenshot (6).png)
+![FaithCare Make.com Automation Workflow](<Screenshot (6).png>)
+
