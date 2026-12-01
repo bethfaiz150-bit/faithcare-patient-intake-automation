@@ -1,0 +1,63 @@
+# FaithCare – Automated Patient Intake System
+
+## Project Overview
+FaithCare is a no-cost healthcare patient intake automation prototype built using Google Forms, Google Sheets and Make.com.
+
+The project demonstrates how simple automation can streamline the collection and organisation of patient intake information while keeping clinical decisions under human control.
+
+## Project Objectives
+- Collect patient intake information through Google Forms.
+- Store submitted information in Google Sheets.
+- Automatically identify unprocessed submissions.
+- Transfer intake records into a dedicated human-review queue.
+- Track processing status to reduce duplicate entries.
+
+## Tools and Technologies
+- Google Forms – intake form.
+- Google Sheets – data storage and review queue.
+- Make.com – workflow automation.
+- GitHub – project documentation and portfolio.
+
+## Workflow Architecture
+
+1. A user submits the intake form.
+2. Google Forms records the response in Google Sheets.
+3. Make.com searches for unprocessed records.
+4. Make.com copies the records into the Review Queue.
+5. The original record is marked as `PROCESSED`.
+6. A human reviewer examines the submitted information.
+
+**Workflow:** Google Forms → Google Sheets → Make.com → Review Queue → Human Review.
+
+## Automation Modules
+- Search Rows
+- Add a Row
+- Update a Row
+
+## Safety, Privacy and Limitations
+This is an educational prototype, not a clinical triage or diagnostic system.
+
+- It does not diagnose patients or determine clinical urgency.
+- All clinical decisions remain with qualified healthcare professionals.
+- Only synthetic data should be used during development and demonstration.
+- Real-world deployment would require appropriate organisational approval, privacy safeguards, access controls and compliance with applicable data-protection requirements.
+- Anyone experiencing an emergency should seek immediate medical attention rather than wait for an online form response.
+
+## Learning Outcomes
+Through this project, I gained practical experience in:
+- No-code workflow automation.
+- Healthcare information management.
+- Google Forms and Google Sheets integration.
+- Data processing and status tracking.
+- Human-in-the-loop healthcare workflows.
+- Responsible use of automation in healthcare.
+
+## Project Status
+**Completed initial automation prototype.**
+
+Further improvements may include notifications for human reviewers, audit tracking and enhanced data validation.
+
+## Author
+**Faith Chebet**
+
+Clinical Medicine and Surgery Graduate | Healthcare Technology | Health Informatics | AI Automation
