@@ -64,4 +64,26 @@ Clinical Medicine and Surgery Graduate | Healthcare Technology | Health Informat
 ## Workflow Screenshot
 
 ![FaithCare Make.com Automation Workflow](<Screenshot (6).png>)
+## AI-Assisted Clinical Documentation (Version 2)
+
+The next development phase explores integrating Google's Gemini AI to organise synthetic patient intake information into structured documentation for human review.
+
+### Planned capabilities
+- Organise patient intake information.
+- Identify missing or unclear information.
+- Preserve the original meaning of submitted information.
+- Generate structured documentation summaries.
+- Flag every summary for human clinical review.
+
+### Safety and limitations
+- No autonomous diagnosis.
+- No medication prescriptions or treatment recommendations.
+- No automated clinical triage decisions.
+- Human healthcare professionals remain responsible for clinical decisions.
+- Synthetic data only during development and testing.
+
+### Development status
+The Gemini prompt was successfully tested in Google AI Studio. API integration through Make.com is currently under troubleshooting due to a temporary service availability error (503).
+
+This feature is a prototype and is not intended for real-world clinical use.
 
