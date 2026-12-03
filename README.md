@@ -210,5 +210,5 @@ The interactive web prototype has been generated and tested in Google AI Studio 
 
 **2. FaithCare Document Review Output**
 
-![FaithCare Document Review](<Screenshot (10).png>)
+![FaithCare Document Review](<Screenshot (11).png>)
 
