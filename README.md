@@ -204,11 +204,11 @@ The interactive web prototype has been generated and tested in Google AI Studio 
 **Developer:** Faith Chebet
 ### FaithCare Version 5 – Application Screenshots
 
-**Application Interface**
+**1. FaithCare Application Interface**
 
-![FaithCare Application](screenshot12.png)
+![FaithCare Application](<Screenshot (12).png>)
 
-**Document Review Output**
+**2. FaithCare Document Review Output**
 
-![FaithCare Document Review](screenshot%2010.png)
+![FaithCare Document Review](<Screenshot (10).png>)
 
