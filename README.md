@@ -211,4 +211,7 @@ The interactive web prototype has been generated and tested in Google AI Studio 
 **2. FaithCare Document Review Output**
 
 ![FaithCare Document Review](<Screenshot (11).png>)
+### Try the FaithCare Demo
+
+[Open FaithCare AI Document Checker](https://ai.studio/apps/940bc158-7842-42c0-92e7-e43e72c48885)
 
