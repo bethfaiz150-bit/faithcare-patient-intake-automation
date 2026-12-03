@@ -111,4 +111,50 @@ Prompt testing completed successfully on several synthetic examples. Automated A
 The Gemini prompt was successfully tested in Google AI Studio. API integration through Make.com is currently under troubleshooting due to a temporary service availability error (503).
 
 This feature is a prototype and is not intended for real-world clinical use.
+## Version 4: AI Clinical Document Quality Checker
+
+### Project Overview
+FaithCare Version 4 explores the use of generative AI to assess the completeness and consistency of synthetic clinical documentation.
+
+The prototype uses Google AI Studio and custom clinical prompts to identify documentation gaps, conflicting entries, and duplicated information while preserving the original source content.
+
+### Key Capabilities
+- Structured clinical information extraction
+- Missing documentation detection
+- Identification of conflicting clinical entries
+- Duplicate documentation detection
+- Differentiation between NOT DOCUMENTED, NOT RECORDED, UNKNOWN, and UNCLEAR
+- Preservation of recorded numerical observations and units
+- Human-in-the-loop review flagging
+
+### Testing and Validation
+Three synthetic clinical documentation test cases were evaluated:
+
+| Test | Scenario | Result |
+|---|---|---|
+| FC004 | Missing documentation | Passed |
+| FC005 | Conflicting entries | Passed |
+| FC006 | Duplicate documentation | Passed |
+
+These results demonstrate successful performance on the three designed examples, not clinical validation or proof of general accuracy.
+
+### Technology
+- Google AI Studio
+- Gemini
+- Clinical Prompt Engineering
+- Synthetic clinical documentation
+
+### Safety and Ethical Considerations
+- No autonomous diagnosis
+- No treatment recommendations
+- No automated clinical triage
+- No invented patient information
+- Human professional review remains mandatory
+- Synthetic data only during development and testing
+
+### Development Status
+Prompt development and initial testing completed. Future work includes structured report generation, improved validation, and potential integration with the existing FaithCare automation workflow.
+
+**Developer:** Faith Chebet  
+**Project:** FaithCare – Healthcare AI Automation Portfolio
 
