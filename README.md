@@ -157,4 +157,49 @@ Prompt development and initial testing completed. Future work includes structure
 
 **Developer:** Faith Chebet  
 **Project:** FaithCare – Healthcare AI Automation Portfolio
+ 
+
+## Version 5: FaithCare AI Document Checker – Interactive Web Prototype
+
+### Overview
+Version 5 introduces a user-facing web application built using Google AI Studio Build. The application is designed to help healthcare documentation professionals review the completeness and consistency of synthetic clinical notes.
+
+### Key Features
+- Clinical note text input.
+- Sample outpatient note, discharge summary and intake note presets.
+- Document review workflow.
+- Patient reference identification.
+- Identification of fields present and missing.
+- Identification of unclear information.
+- Potential inconsistencies and duplicate documentation.
+- Data quality observations.
+- Mandatory `PENDING HUMAN REVIEW` status.
+
+### Technology Used
+- Google AI Studio Build
+- Gemini AI
+- HTML/CSS/JavaScript generated through the app-building environment
+
+### Testing
+Tested the application using three built-in synthetic document samples:
+1. Outpatient Note
+2. Discharge Summary
+3. Intake Note
+
+The initial test output displayed the expected documentation review sections and human-review status.
+
+### Safety and Limitations
+- Synthetic test data only.
+- No real patient information.
+- Not a diagnostic or clinical decision-making tool.
+- Does not prescribe medication or recommend treatment.
+- Does not determine patient urgency.
+- Does not invent missing clinical information.
+- All documentation outputs require professional human review.
+- The prototype has not undergone clinical validation.
+
+### Development Status
+The interactive web prototype has been generated and tested in Google AI Studio Build. Further development, security review and integration testing are required before any real-world deployment.
+
+**Developer:** Faith Chebet
 
