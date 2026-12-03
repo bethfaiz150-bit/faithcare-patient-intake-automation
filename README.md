@@ -81,6 +81,31 @@ The next development phase explores integrating Google's Gemini AI to organise s
 - No automated clinical triage decisions.
 - Human healthcare professionals remain responsible for clinical decisions.
 - Synthetic data only during development and testing.
+- ## Version 3: AI-Assisted Medical Document Processing
+
+### Project objective
+Explore how generative AI can extract and organise information from synthetic clinical documents while preserving the original meaning and identifying missing information.
+
+### Capabilities tested
+- Structured clinical information extraction
+- Missing-information identification
+- Preservation of numerical observations and units
+- Differentiation between NOT DOCUMENTED, NOT RECORDED, UNKNOWN, and UNCLEAR
+- Identification of potential documentation gaps
+- Human-in-the-loop review
+
+### Testing
+Synthetic clinical documentation examples were tested using Google AI Studio and a custom clinical documentation prompt.
+
+### Safety principles
+- No autonomous diagnosis or treatment recommendations
+- No automated clinical triage
+- No invented patient information
+- Human professional review remains mandatory
+- Synthetic data only
+
+### Development status
+Prompt testing completed successfully on several synthetic examples. Automated API integration remains a future development step.
 
 ### Development status
 The Gemini prompt was successfully tested in Google AI Studio. API integration through Make.com is currently under troubleshooting due to a temporary service availability error (503).
