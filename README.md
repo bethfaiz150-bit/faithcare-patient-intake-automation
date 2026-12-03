@@ -202,4 +202,13 @@ The initial test output displayed the expected documentation review sections and
 The interactive web prototype has been generated and tested in Google AI Studio Build. Further development, security review and integration testing are required before any real-world deployment.
 
 **Developer:** Faith Chebet
+### FaithCare Version 5 – Application Screenshots
+
+**Application Interface**
+
+![FaithCare Application](screenshot12.png)
+
+**Document Review Output**
+
+![FaithCare Document Review](screenshot%2010.png)
 
