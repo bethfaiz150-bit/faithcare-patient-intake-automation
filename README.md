@@ -214,4 +214,7 @@ The interactive web prototype has been generated and tested in Google AI Studio 
 ### Try the FaithCare Demo
 
 [Open FaithCare AI Document Checker](https://ai.studio/apps/940bc158-7842-42c0-92e7-e43e72c48885)
+### Project Case Study
+
+Read the full [FaithCare Portfolio Case Study](FAITHCARE_CASE_STUDY.md) to explore the project background, development process, technologies, testing and future improvements.
 
