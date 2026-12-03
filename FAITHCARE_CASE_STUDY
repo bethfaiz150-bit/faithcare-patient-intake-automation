@@ -1,0 +1,121 @@
+# FaithCare: AI-Assisted Healthcare Documentation and Patient Intake
+
+**Developer:** Faith Chebet  
+**Field:** Healthcare AI | Health Informatics | Workflow Automation  
+**Project status:** Educational prototype
+
+## 1. Project Background
+
+FaithCare is a healthcare technology project developed to explore how AI and workflow automation can support administrative and clinical documentation processes.
+
+The project combines my academic background in Clinical Medicine and Surgery with my growing skills in AI automation, health informatics and digital health.
+
+## 2. Problem Statement
+
+Healthcare documentation can contain missing information, unclear entries, repeated information and inconsistencies.
+
+These documentation quality issues can make reviewing patient records more difficult.
+
+FaithCare explores how automated workflows and AI-assisted document checking can help identify such issues for human review.
+
+## 3. Project Objectives
+
+- Explore healthcare workflow automation.
+- Organise patient intake information.
+- Identify missing and unclear documentation.
+- Flag potential inconsistencies and duplicate entries.
+- Maintain human oversight throughout the process.
+
+## 4. Technologies Used
+
+- Google Forms – synthetic patient intake.
+- Google Sheets – data storage and review queue.
+- Make.com – workflow automation.
+- Google AI Studio Build – interactive application development.
+- Gemini AI – AI-assisted documentation experiments.
+- GitHub – project documentation and portfolio hosting.
+
+## 5. Project Development
+
+**Version 1: Automated Patient Intake**
+
+Created a workflow connecting Google Forms, Google Sheets and Make.com to transfer unprocessed submissions into a separate human-review queue.
+
+**Version 2: AI-Assisted Clinical Documentation**
+
+Explored structured clinical documentation using Gemini and synthetic clinical examples.
+
+**Version 3: Medical Document Processing**
+
+Developed prompts for extracting and organising information from synthetic clinical notes.
+
+**Version 4: Clinical Document Quality Checker**
+
+Tested prompts for identifying missing fields, unclear information, inconsistencies and duplicate documentation.
+
+**Version 5: Interactive FaithCare AI Document Checker**
+
+Built a user-facing application in Google AI Studio Build. It supports synthetic sample notes and generates documentation review reports.
+
+## 6. Testing and Results
+
+The interactive prototype was tested using three sample document types:
+
+- Outpatient Note
+- Discharge Summary
+- Intake Note
+
+The reports displayed the expected documentation review sections, including missing information, unclear information, potential inconsistencies, duplicate documentation and human-review status.
+
+The shared application was also opened and tested in an incognito browser without signing in.
+
+These tests demonstrate prototype functionality, not clinical effectiveness or validation.
+
+## 7. Safety and Ethical Considerations
+
+FaithCare is an educational prototype.
+
+- Uses synthetic data only.
+- Does not diagnose or prescribe.
+- Does not recommend treatment.
+- Does not determine patient urgency.
+- Does not invent missing clinical information.
+- Requires professional human review.
+- Has not undergone clinical validation or approval for real-world clinical use.
+
+## 8. Skills Demonstrated
+
+- Healthcare workflow automation
+- Clinical documentation
+- Prompt engineering
+- AI-assisted document processing
+- Google Sheets
+- Make.com
+- Health informatics
+- Basic application development
+- GitHub project documentation
+- Human-in-the-loop AI design
+
+## 9. Future Development
+
+- Improve document quality checks.
+- Explore secure API integration.
+- Add more synthetic test cases.
+- Improve usability and accessibility.
+- Conduct appropriate security, privacy and clinical governance reviews before any real-world deployment.
+
+## 10. Project Links
+
+**GitHub Repository:**  
+https://github.com/faithchebet151-dev/faithcare-patient-intake-automation
+
+**Live Demonstration:**  
+[https://ai.studio/apps/940bc158-7842-42c0-92e7-e43e72c48885]
+
+---
+
+**About the Developer**
+
+Faith Chebet is a Clinical Medicine and Surgery graduate interested in healthcare AI, health informatics, clinical data management and AI workflow automation.
+
+FaithCare represents an ongoing effort to apply clinical knowledge to practical healthcare technology projects.
